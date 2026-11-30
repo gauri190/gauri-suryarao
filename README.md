@@ -33,3 +33,6 @@ Install dependencies:
 Raw observations are preserved. Flags are explainable and reviewable. Screening scores are heuristic, not probabilities of failure.
 
 See `DECISIONS.md` for methodology and limitations.
+## Project Demonstration
+
+Video: https://drive.google.com/file/d/1yvxmAa_XqsNNBUvSAzKud_9s75j9ftBR/view?usp=drive_link
